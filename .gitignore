@@ -1,17 +1,23 @@
-# Local secrets, credentials and environment files
+# Local secrets and credentials
 .env
 .env.*
 !.env.example
 *.secret
 *.secrets
 *.token
-
-# Private keys and local credentials (tracked historical files require separate cleanup)
 *.key
 *_key.pem
 private*.pem
 
-# Generated outputs and local caches
+# Generated lab credentials and runtime output
+mTLS-DH-CyberLab/**/client_key.pem
+mTLS-DH-CyberLab/**/server_key.pem
+mTLS-DH-CyberLab/**/ca_key.pem
+mTLS-DH-CyberLab/**/ca:key.pem
+mTLS-DH-CyberLab/**/dh_assets/*SharedSecret*
+RSA-OAEP decryption on a server/server/*.key
+
+# Python and generated output
 __pycache__/
 *.py[cod]
 .pytest_cache/
