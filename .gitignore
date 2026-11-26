@@ -1,4 +1,4 @@
-# Local secrets and credentials
+# Local secrets, credentials and environment files
 .env
 .env.*
 !.env.example
@@ -9,13 +9,12 @@
 *_key.pem
 private*.pem
 
-# Generated lab credentials and runtime output
-mTLS-DH-CyberLab/**/client_key.pem
-mTLS-DH-CyberLab/**/server_key.pem
-mTLS-DH-CyberLab/**/ca_key.pem
-mTLS-DH-CyberLab/**/ca:key.pem
-mTLS-DH-CyberLab/**/dh_assets/*SharedSecret*
-RSA-OAEP decryption on a server/server/*.key
+# Known lab-only generated credentials and shared-secret artifacts
+mTLS-DH-CyberLab/setup/ca:key.pem
+mTLS-DH-CyberLab/CLIENT-LINUX-MX/dh_assets/AliceSharedSecret.bin
+mTLS-DH-CyberLab/SERVER-VICTIM/server_key.pem
+mTLS-DH-CyberLab/CLIENT-LINUX-MX/client_key.pem
+RSA-OAEP decryption on a server/server/pub_priv_pair.key
 
 # Python and generated output
 __pycache__/
