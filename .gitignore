@@ -1,0 +1,24 @@
+# Local secrets, credentials and environment files
+.env
+.env.*
+!.env.example
+*.secret
+*.secrets
+*.token
+
+# Private keys and local credentials (tracked historical files require separate cleanup)
+*.key
+*_key.pem
+private*.pem
+
+# Generated outputs and local caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+results/
+reports/generated/
+*.log
+.DS_Store
+Thumbs.db
