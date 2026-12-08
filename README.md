@@ -5,6 +5,16 @@
 > [!WARNING]
 > Questo repository è destinato esclusivamente a esercitazioni autorizzate, ambienti isolati e formazione personale. Non utilizzare script o tecniche contro sistemi, reti o persone prive di autorizzazione esplicita.
 
+## My contribution
+
+Questo repository nasce da un fork di [N93403/cyber](https://github.com/N93403/cyber) ed è ora autonomo — l'attribuzione all'autore originale è mantenuta (vedi "Fonte originale" in fondo).
+
+Il mio lavoro qui:
+- Ho curato e organizzato i laboratori, l'indice e la documentazione.
+- Nel novembre 2026 ho neutralizzato materiale sensibile committato per errore (chiavi private RSA e segreti condivisi di laboratorio) e aggiunto le relative regole di ignore.
+
+Non ho scritto tutti i laboratori: gran parte del materiale proviene dal progetto originale.
+
 ## Indice dei laboratori
 
 ### Analisi vulnerabilità e sfruttamento
@@ -102,4 +112,4 @@ Per indicazioni etiche consulta [Disclaimer](./Disclaimer).
 
 ## Fonte originale
 
-Questo repository è un fork del progetto [N93403/cyber](https://github.com/N93403/cyber).
+Questo repository nasce da un fork del progetto [N93403/cyber](https://github.com/N93403/cyber) ed è ora autonomo.
